@@ -144,7 +144,7 @@ export default function Hero() {
               <span className="relative inline-flex h-2 w-2 rounded-full bg-brand-red" />
             </span>
             <p className="text-[9px] font-bold uppercase tracking-[0.14em] text-brand-red sm:text-[11px]">
-              Digital Marketing Expert • Team Lead &amp; Freelancer • 3.5+ Years
+              Digital Marketing Lead • SEO &amp; Performance Marketing • 3.5+ Years
             </p>
           </motion.div>
 
@@ -156,7 +156,7 @@ export default function Hero() {
           >
             Hi, I'm a
             <span className="mt-2 block text-stroke hero-outline">
-              Digital<br />Marketing<br />Expert
+              Digital<br />Marketing<br />Lead
             </span>
           </motion.h1>
 
@@ -166,10 +166,10 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
           >
-            I help businesses turn search, paid media, app monetization, content, and
-            analytics into measurable growth. My work spans SEO, paid media, social
-            growth, branding, lead generation, AdMob, AppLovin, and performance
-            analytics across in-house roles and freelance projects.
+            I help businesses turn SEO, paid ads, social media, branding, lead
+            generation, content, and analytics into measurable growth. I currently
+            lead digital marketing at VBLP Tech Solutions while continuing to support
+            freelance growth projects across India and remote markets.
           </motion.p>
 
           <motion.div
