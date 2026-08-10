@@ -167,9 +167,9 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.2 }}
           >
             I help businesses turn SEO, paid ads, social media, branding, lead
-            generation, content, and analytics into measurable growth. I currently
-            lead digital marketing at VBLP Tech Solutions while continuing to support
-            freelance growth projects across India and remote markets.
+            generation, content, and analytics into measurable growth. As a digital
+            marketing expert in Hyderabad and freelance digital marketing consultant,
+            I lead growth at VBLP Tech Solutions while supporting brands across India.
           </motion.p>
 
           <motion.div
