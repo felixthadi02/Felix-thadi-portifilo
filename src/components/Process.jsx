@@ -74,8 +74,10 @@ export default function Process() {
           your brand to new heights
         </h2>
         
-        <p className="text-black/60 text-base max-w-xl mx-auto font-sans">
-          A systematic digital marketing workflow that connects research, strategy, execution, and performance optimization.
+        <p className="text-black/60 text-base max-w-2xl mx-auto font-sans">
+          A systematic digital marketing workflow for Hyderabad businesses, Indian
+          brands, and freelance clients that connects research, strategy, execution,
+          SEO, paid media, lead generation, and performance optimization.
         </p>
 
         {/* Hand-drawn Arrow Sketch Icon */}
