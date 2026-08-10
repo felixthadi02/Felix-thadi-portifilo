@@ -2,11 +2,19 @@ import { motion } from 'framer-motion';
 
 const experiences = [
   {
+    role: 'Digital Marketing Lead',
+    company: 'VBLP TECH SOLUTIONS PVT LTD',
+    type: 'Full-time • On-site • Hyderabad',
+    period: 'Jul 2026 – Present',
+    desc: 'Leading SEO, Google Ads, social media, and lead-generation strategies while handling the marketing team, coordinating with clients, and driving measurable business growth.',
+    tech: ['Digital Marketing Lead', 'Team Handling', 'SEO', 'Google Ads', 'Meta Ads', 'Lead Generation', 'Client Coordination']
+  },
+  {
     role: 'Digital Marketing Expert',
     company: 'JAIMAX SOFTWARE SOLUTIONS PRIVATE LIMITED',
     type: 'Full-time • On-site • Hyderabad',
-    period: 'Mar 2026 – Present',
-    desc: 'Leading digital marketing performance across SEO, paid acquisition, social growth, content, and lead generation while shaping mobile app monetization and revenue optimization strategy.',
+    period: 'Mar 2026 – Jul 2026',
+    desc: 'Led digital marketing performance across SEO, paid acquisition, social growth, content, lead generation, and mobile app monetization strategy.',
     tech: ['Digital Marketing', 'Team Leadership', 'Mobile App Monetization', 'SEO', 'Google Ads', 'Meta Ads', 'Performance Marketing']
   },
   {
