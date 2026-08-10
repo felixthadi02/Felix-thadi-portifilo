@@ -12,9 +12,9 @@ import { FaLinkedinIn } from 'react-icons/fa';
 
 const highlights = [
   { value: '3.5+', label: 'Years of experience', Icon: BriefcaseBusiness },
-  { value: '724+', label: 'LinkedIn followers', Icon: UsersRound },
+  { value: '744+', label: 'LinkedIn followers', Icon: UsersRound },
   { value: '90%', label: 'University grade', Icon: GraduationCap },
-  { value: 'Open', label: 'To new opportunities', Icon: BadgeCheck }
+  { value: 'VBLP', label: 'Current company', Icon: BadgeCheck }
 ];
 
 const education = [
