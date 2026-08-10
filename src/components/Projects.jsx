@@ -109,6 +109,22 @@ const websites = [
     location: 'India',
     image: butterflySistersPreview,
     description: 'A premium ethnic wear and saree shopping platform supported by online discovery, trust-building content, and WhatsApp-led purchase assistance.'
+  },
+  {
+    name: 'VBLP Tech Solutions',
+    url: 'https://vblptechsolutions.com/',
+    industry: 'IT & Digital Services',
+    location: 'Hyderabad, India',
+    initials: 'VBLP',
+    description: 'A technology services brand offering website development, app solutions, BPO support, IT services, and digital marketing for growing businesses.'
+  },
+  {
+    name: 'Shree Annapurna Brahmana Seva Samstha',
+    url: 'https://shreeannapurnabrahmanasevasamstha.com/',
+    industry: 'Vedic Ritual Services',
+    location: 'Hyderabad, India',
+    initials: 'SABS',
+    description: 'A cultural and service platform helping families discover Hindu pooja, homam, and Brahmana seva support with clear online trust signals.'
   }
 ];
 
@@ -161,6 +177,41 @@ function CapabilityIcon({ icon: Icon, size = 18, className = '' }) {
   return <Icon size={size} className={className} aria-hidden="true" />;
 }
 
+function WebsitePreview({ website }) {
+  if (website.image) {
+    return (
+      <img
+        src={website.image}
+        alt={`${website.name} website homepage preview`}
+        width="960"
+        height="540"
+        loading="lazy"
+        className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.035]"
+      />
+    );
+  }
+
+  return (
+    <div className="relative h-full w-full overflow-hidden bg-[radial-gradient(circle_at_78%_18%,rgba(255,42,42,0.32),transparent_30%),linear-gradient(135deg,#151515_0%,#090909_58%,#260707_100%)]">
+      <div className="absolute inset-0 opacity-20 bg-[linear-gradient(90deg,rgba(255,255,255,0.11)_1px,transparent_1px),linear-gradient(0deg,rgba(255,255,255,0.08)_1px,transparent_1px)] bg-[size:34px_34px]" />
+      <div className="absolute left-5 top-5 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-[9px] font-bold uppercase tracking-[0.16em] text-white/70 backdrop-blur-md">
+        New Project
+      </div>
+      <div className="absolute bottom-0 left-0 right-0 p-6">
+        <div className="mb-4 inline-flex h-16 w-16 items-center justify-center rounded-2xl border border-brand-red/50 bg-brand-red/15 text-lg font-black tracking-tight text-white shadow-[0_18px_45px_rgba(255,42,42,0.18)]">
+          {website.initials}
+        </div>
+        <p className="max-w-[16rem] text-[10px] font-mono uppercase tracking-[0.18em] text-brand-red">
+          {website.industry}
+        </p>
+        <h4 className="mt-2 max-w-[18rem] text-2xl font-black uppercase leading-none text-white">
+          {website.name}
+        </h4>
+      </div>
+    </div>
+  );
+}
+
 export default function Projects() {
   return (
     <section id="projects" className="relative bg-[#0e0e0e] text-white pt-24 pb-32 px-6 md:px-12 select-none overflow-hidden border-t border-white/5">
@@ -195,14 +246,7 @@ export default function Projects() {
                 className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand-red"
               >
                 <div className="relative aspect-[16/9] overflow-hidden bg-black">
-                  <img
-                    src={website.image}
-                    alt={`${website.name} website homepage preview`}
-                    width="960"
-                    height="540"
-                    loading="lazy"
-                    className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.035]"
-                  />
+                  <WebsitePreview website={website} />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/5" />
                   <div className="absolute left-4 top-4 flex items-center gap-2 rounded-full border border-white/15 bg-black/65 px-3 py-1.5 backdrop-blur-md">
                     <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 shadow-[0_0_10px_rgba(52,211,153,0.8)]" />
