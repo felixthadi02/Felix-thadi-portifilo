@@ -53,7 +53,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-8 border-t border-white/10 items-center text-left">
           <div className="text-xs font-mono text-white/40 tracking-wider">
             &copy; {currentYear} Felix Thadi. All rights reserved. <br />
-            <span className="text-[10px] text-white/30">Digital Marketing Expert & Team Lead</span>
+            <span className="text-[10px] text-white/30">Digital Marketing Lead & Growth Marketer</span>
           </div>
           <div className="flex flex-wrap gap-4">
             <a href="mailto:felix.thadi@gmail.com" className="flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 hover:bg-brand-red/10 hover:border-brand-red/30 transition-all">
