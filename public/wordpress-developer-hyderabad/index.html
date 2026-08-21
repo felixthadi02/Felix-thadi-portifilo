@@ -148,6 +148,8 @@
       footer .wrap { flex-direction:column; }
     }
   </style>
+  <link rel="stylesheet" href="/service-page.css" />
+  <script defer src="/service-page.js"></script>
 </head>
 <body>
   <header class="nav">
@@ -187,7 +189,7 @@
       </div>
     </section>
 
-    <section>
+    <section class="reveal">
       <div class="wrap">
         <div class="section-head">
           <span class="eyebrow">WordPress services</span>
@@ -205,7 +207,7 @@
       </div>
     </section>
 
-    <section class="light">
+    <section class="light reveal">
       <div class="wrap">
         <div class="section-head">
           <span class="eyebrow">Development process</span>
@@ -221,7 +223,7 @@
       </div>
     </section>
 
-    <section>
+    <section class="reveal">
       <div class="wrap">
         <div class="section-head">
           <span class="eyebrow">Why work with Felix</span>
@@ -234,7 +236,19 @@
       </div>
     </section>
 
-    <section aria-labelledby="faq-title">
+    <section id="pricing" class="reveal">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">WordPress pricing</span><h2>Clear starting packages</h2><p>Indicative pricing for professional WordPress projects. Final pricing depends on pages, content, integrations, products, and custom functionality.</p></div>
+        <div class="pricing">
+          <article class="price-card"><span class="tag">Campaign-ready</span><h3>Landing Page</h3><div class="price">₹12,000</div><ul><li>One responsive page</li><li>Lead form and WhatsApp</li><li>Basic SEO metadata</li><li>Analytics integration</li></ul></article>
+          <article class="price-card featured"><span class="tag">Most popular</span><h3>Business WordPress</h3><div class="price">₹25,000</div><ul><li>Up to five core pages</li><li>Custom responsive design</li><li>CMS and contact journeys</li><li>SEO and analytics setup</li></ul></article>
+          <article class="price-card"><span class="tag">Online selling</span><h3>WooCommerce</h3><div class="price">₹45,000</div><ul><li>Product catalogue setup</li><li>Cart and checkout</li><li>Payment integration</li><li>Analytics foundations</li></ul></article>
+        </div>
+        <p class="price-note">Domain, hosting, premium plugins, product entry, and advanced integrations are separate when required.</p>
+      </div>
+    </section>
+
+    <section class="reveal" aria-labelledby="faq-title">
       <div class="wrap">
         <div class="section-head"><span class="eyebrow">Frequently asked questions</span><h2 id="faq-title">WordPress development in Hyderabad</h2></div>
         <div class="faq">
@@ -261,3 +275,4 @@
   </footer>
 </body>
 </html>
+

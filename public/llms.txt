@@ -51,6 +51,10 @@
 - Experience: https://felix-thadi-portifilo.vercel.app/#experience
 - Web development and digital marketing services: https://felix-thadi-portifilo.vercel.app/#services
 - Expertise and work: https://felix-thadi-portifilo.vercel.app/#projects
+- Digital marketing expert in Hyderabad: https://felix-thadi-portifilo.vercel.app/digital-marketing-expert-hyderabad/
+- SEO expert in Hyderabad: https://felix-thadi-portifilo.vercel.app/seo-expert-hyderabad/
+- Google Ads and Meta Ads expert in Hyderabad: https://felix-thadi-portifilo.vercel.app/google-ads-expert-hyderabad/
+- Website development in Hyderabad: https://felix-thadi-portifilo.vercel.app/website-development-hyderabad/
 - WordPress developer in Hyderabad: https://felix-thadi-portifilo.vercel.app/wordpress-developer-hyderabad/
 - Contact and project enquiry: https://felix-thadi-portifilo.vercel.app/#start-project
 
@@ -62,3 +66,4 @@ Felix Thadi is a Digital Marketing Lead, digital marketing expert, WordPress dev
 
 - Sitemap: https://felix-thadi-portifilo.vercel.app/sitemap.xml
 - Robots: https://felix-thadi-portifilo.vercel.app/robots.txt
+

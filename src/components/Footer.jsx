@@ -15,9 +15,11 @@ export default function Footer() {
           <div className="flex flex-col space-y-3">
             <h5 className="text-[11px] font-mono tracking-widest text-white/50 uppercase">Core Services</h5>
             <ul className="text-xs font-mono tracking-wider uppercase text-white/80 space-y-1.5">
-              <li>SEO & Performance Marketing</li>
-              <li>Google & Meta Advertising</li>
-              <li>WordPress & Website Development</li>
+              <li><a className="transition-colors hover:text-brand-red" href="/digital-marketing-expert-hyderabad/">Digital Marketing Services</a></li>
+              <li><a className="transition-colors hover:text-brand-red" href="/seo-expert-hyderabad/">SEO & Local SEO</a></li>
+              <li><a className="transition-colors hover:text-brand-red" href="/google-ads-expert-hyderabad/">Google & Meta Advertising</a></li>
+              <li><a className="transition-colors hover:text-brand-red" href="/website-development-hyderabad/">Website Development</a></li>
+              <li><a className="transition-colors hover:text-brand-red" href="/wordpress-developer-hyderabad/">WordPress Development</a></li>
               <li>Mobile App Monetization</li>
               <li>Analytics & Content Strategy</li>
             </ul>
@@ -76,3 +78,4 @@ export default function Footer() {
     </footer>
   );
 }
+
