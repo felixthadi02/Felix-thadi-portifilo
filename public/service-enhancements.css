@@ -1,0 +1,441 @@
+.hero-grid {
+  grid-template-columns: minmax(0, 1.05fr) minmax(380px, .95fr);
+}
+
+.visual-stage {
+  position: relative;
+  min-height: 540px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .16);
+  border-radius: 30px;
+  background: #160505;
+  box-shadow: 0 34px 100px rgba(0, 0, 0, .55), 0 0 0 1px rgba(255, 34, 34, .08) inset;
+  isolation: isolate;
+  animation: visualEntrance .9s .12s cubic-bezier(.22, 1, .36, 1) both;
+  transform-style: preserve-3d;
+}
+
+.visual-stage > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 60% center;
+  filter: saturate(.82) contrast(1.08) brightness(.8);
+  transform: scale(1.025);
+  transition: transform .8s cubic-bezier(.22, 1, .36, 1), filter .8s ease;
+}
+
+.visual-stage:hover > img {
+  transform: scale(1.065);
+  filter: saturate(1) contrast(1.06) brightness(.88);
+}
+
+.visual-stage::before,
+.visual-stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.visual-stage::before {
+  background: linear-gradient(180deg, rgba(0, 0, 0, .04), transparent 45%, rgba(0, 0, 0, .88)), linear-gradient(90deg, rgba(0, 0, 0, .48), transparent 42%);
+}
+
+.visual-stage::after {
+  inset: auto -22% -48% 26%;
+  width: 78%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(255, 255, 255, .16);
+  border-radius: 50%;
+  box-shadow: 0 0 0 58px rgba(255, 255, 255, .035), 0 0 0 118px rgba(255, 255, 255, .02);
+  animation: orbitPulse 5s ease-in-out infinite;
+}
+
+.visual-grid {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: .23;
+  background-image: linear-gradient(rgba(255, 255, 255, .1) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .1) 1px, transparent 1px);
+  background-size: 46px 46px;
+  mask-image: linear-gradient(to bottom, #000, transparent 75%);
+  animation: gridDrift 14s linear infinite;
+}
+
+.float-card {
+  position: absolute;
+  z-index: 3;
+  min-width: 170px;
+  border: 1px solid rgba(255, 255, 255, .18);
+  border-radius: 17px;
+  padding: 14px 16px;
+  background: rgba(13, 13, 13, .76);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, .38);
+  backdrop-filter: blur(16px);
+}
+
+.float-card span {
+  display: block;
+  color: rgba(255, 255, 255, .58);
+  font: 800 9px/1.2 monospace;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.float-card strong {
+  display: block;
+  margin-top: 7px;
+  font-size: 19px;
+  line-height: 1.05;
+  letter-spacing: -.025em;
+  text-transform: uppercase;
+}
+
+.float-card strong::after {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-left: 8px;
+  border-radius: 50%;
+  background: #27e99b;
+  box-shadow: 0 0 14px #27e99b;
+  vertical-align: middle;
+  animation: statusPulse 1.8s ease-in-out infinite;
+}
+
+.float-one {
+  top: 28px;
+  right: 24px;
+  animation: floatingOne 4.8s ease-in-out infinite;
+}
+
+.float-two {
+  left: 22px;
+  bottom: 105px;
+  animation: floatingTwo 5.4s ease-in-out infinite;
+}
+
+.visual-caption {
+  position: absolute;
+  right: 22px;
+  bottom: 22px;
+  left: 22px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border: 1px solid rgba(255, 255, 255, .14);
+  border-radius: 18px;
+  padding: 15px 17px;
+  background: rgba(8, 8, 8, .74);
+  backdrop-filter: blur(18px);
+}
+
+.visual-caption .live-dot {
+  width: 11px;
+  height: 11px;
+  flex: 0 0 11px;
+  border-radius: 50%;
+  background: var(--red);
+  box-shadow: 0 0 0 7px rgba(255, 34, 34, .14), 0 0 22px var(--red);
+  animation: statusPulse 1.8s ease-in-out infinite;
+}
+
+.visual-caption small,
+.visual-caption strong {
+  display: block;
+}
+
+.visual-caption small {
+  color: rgba(255, 255, 255, .5);
+  font: 800 9px/1.2 monospace;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.visual-caption strong {
+  margin-top: 4px;
+  font-size: 15px;
+  text-transform: uppercase;
+}
+
+.systems-section {
+  position: relative;
+  overflow: hidden;
+  padding-top: 8px;
+}
+
+.systems-section::before {
+  content: "";
+  position: absolute;
+  top: 12%;
+  right: -12%;
+  width: 460px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: rgba(255, 34, 34, .09);
+  filter: blur(100px);
+  pointer-events: none;
+}
+
+.systems-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.system-card {
+  position: relative;
+  min-height: 260px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 24px;
+  background: linear-gradient(145deg, rgba(255, 34, 34, .08), transparent 52%), var(--surface);
+  box-shadow: 0 20px 55px rgba(0, 0, 0, .22);
+  transform-style: preserve-3d;
+  transition: border-color .25s ease, box-shadow .25s ease;
+}
+
+.system-card:hover {
+  border-color: rgba(255, 34, 34, .62);
+  box-shadow: 0 24px 70px rgba(255, 34, 34, .1);
+}
+
+.system-card .system-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.system-card .system-icon {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 14px;
+  background: var(--red);
+  color: #fff;
+  font-size: 19px;
+  box-shadow: 0 10px 28px rgba(255, 34, 34, .25);
+}
+
+.system-card .system-index {
+  color: rgba(255, 255, 255, .38);
+  font: 800 10px/1 monospace;
+  letter-spacing: .15em;
+}
+
+.system-card h3 {
+  margin: 24px 0 7px;
+  font-size: 21px;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.system-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.signal-bars {
+  position: absolute;
+  right: 24px;
+  bottom: 25px;
+  left: 24px;
+  display: flex;
+  height: 48px;
+  align-items: flex-end;
+  gap: 7px;
+}
+
+.signal-bars i {
+  flex: 1;
+  height: var(--height, 30%);
+  border-radius: 4px 4px 1px 1px;
+  background: linear-gradient(to top, rgba(255, 34, 34, .25), #ff3434);
+  transform-origin: bottom;
+  animation: barGrow 2.7s var(--bar-delay, 0s) ease-in-out infinite alternate;
+}
+
+.signal-ring {
+  position: absolute;
+  right: 25px;
+  bottom: 20px;
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: conic-gradient(var(--red) 0 72%, rgba(255, 255, 255, .09) 72% 100%);
+  animation: ringTurn 8s linear infinite;
+}
+
+.signal-ring::after {
+  content: "LIVE";
+  position: absolute;
+  inset: 9px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #151515;
+  color: #fff;
+  font: 800 8px/1 monospace;
+  letter-spacing: .12em;
+}
+
+.signal-path {
+  position: absolute;
+  right: 24px;
+  bottom: 28px;
+  left: 24px;
+  height: 46px;
+  background: linear-gradient(120deg, transparent 0 8%, var(--red) 8% 10%, transparent 10% 27%, var(--red) 27% 29%, transparent 29% 48%, var(--red) 48% 50%, transparent 50% 68%, var(--red) 68% 70%, transparent 70% 88%, var(--red) 88% 90%, transparent 90%);
+  clip-path: polygon(0 82%, 10% 64%, 22% 76%, 34% 35%, 47% 57%, 59% 18%, 72% 42%, 85% 8%, 100% 22%, 100% 29%, 85% 15%, 72% 49%, 59% 25%, 47% 64%, 34% 42%, 22% 83%, 10% 71%, 0 90%);
+  filter: drop-shadow(0 0 8px rgba(255, 34, 34, .8));
+  animation: signalGlow 2.2s ease-in-out infinite alternate;
+}
+
+.card,
+.price-card,
+.system-card {
+  will-change: transform;
+}
+
+.card::after,
+.price-card::after,
+.system-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, .09), transparent 42%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .25s ease;
+}
+
+.card,
+.price-card {
+  position: relative;
+}
+
+.card:hover::after,
+.price-card:hover::after,
+.system-card:hover::after {
+  opacity: 1;
+}
+
+.price-card.featured::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: -70%;
+  left: -45%;
+  width: 48%;
+  height: 240%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .13), transparent);
+  transform: rotate(18deg);
+  animation: priceShine 5.2s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.price-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.reveal {
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+@keyframes visualEntrance {
+  from { opacity: 0; transform: translateX(48px) scale(.96); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes floatingOne {
+  0%, 100% { transform: translate3d(0, 0, 20px); }
+  50% { transform: translate3d(-7px, -12px, 30px); }
+}
+
+@keyframes floatingTwo {
+  0%, 100% { transform: translate3d(0, 0, 25px); }
+  50% { transform: translate3d(9px, -9px, 34px); }
+}
+
+@keyframes orbitPulse {
+  0%, 100% { opacity: .55; transform: scale(.96); }
+  50% { opacity: 1; transform: scale(1.04); }
+}
+
+@keyframes gridDrift {
+  to { background-position: 46px 46px; }
+}
+
+@keyframes statusPulse {
+  0%, 100% { opacity: .65; transform: scale(.8); }
+  50% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes barGrow {
+  from { transform: scaleY(.38); opacity: .55; }
+  to { transform: scaleY(1); opacity: 1; }
+}
+
+@keyframes ringTurn {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes signalGlow {
+  from { opacity: .45; transform: translateY(3px); }
+  to { opacity: 1; transform: translateY(-2px); }
+}
+
+@keyframes priceShine {
+  0%, 58% { transform: translateX(-220%) rotate(18deg); }
+  82%, 100% { transform: translateX(580%) rotate(18deg); }
+}
+
+@media (max-width: 980px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .visual-stage { min-height: 520px; max-width: 720px; }
+}
+
+@media (max-width: 760px) {
+  .systems-grid { grid-template-columns: 1fr; }
+  .system-card { min-height: 230px; }
+}
+
+@media (max-width: 520px) {
+  .visual-stage { min-height: 430px; border-radius: 24px; }
+  .visual-stage > img { object-position: 62% center; }
+  .float-card { min-width: 145px; padding: 12px 13px; }
+  .float-one { top: 16px; right: 14px; }
+  .float-two { bottom: 95px; left: 14px; }
+  .float-card strong { font-size: 15px; }
+  .visual-caption { right: 14px; bottom: 14px; left: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .visual-stage,
+  .visual-stage::after,
+  .visual-grid,
+  .float-card,
+  .float-card strong::after,
+  .visual-caption .live-dot,
+  .signal-bars i,
+  .signal-ring,
+  .signal-path,
+  .price-card.featured::before {
+    animation: none !important;
+  }
+
+  .visual-stage > img { transform: none; }
+}
