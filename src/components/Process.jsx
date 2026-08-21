@@ -75,9 +75,9 @@ export default function Process() {
         </h2>
         
         <p className="text-black/60 text-base max-w-2xl mx-auto font-sans">
-          A systematic digital marketing workflow for Hyderabad businesses, Indian
-          brands, and freelance clients that connects research, strategy, execution,
-          SEO, paid media, lead generation, and performance optimization.
+          A systematic growth workflow for Hyderabad businesses, Indian brands, and
+          freelance clients that connects website planning, WordPress development,
+          SEO, paid media, lead generation, analytics, and continuous optimization.
         </p>
 
         {/* Hand-drawn Arrow Sketch Icon */}

@@ -5,9 +5,11 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import Experience from './components/Experience';
+import Services from './components/Services';
 import Projects from './components/Projects';
 import Credentials from './components/Credentials';
 import Process from './components/Process';
+import LeadCapture from './components/LeadCapture';
 import Footer from './components/Footer';
 import WhatsAppButton from './components/WhatsAppButton';
 
@@ -27,9 +29,11 @@ function App() {
             <Hero />
             <About />
             <Experience />
+            <Services />
             <Projects />
             <Credentials />
             <Process />
+            <LeadCapture />
           </main>
           <Footer />
           <WhatsAppButton />

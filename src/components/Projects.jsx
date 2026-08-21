@@ -12,6 +12,8 @@ import dubaiLondonPreview from '../assets/websites/dubailondonhospital.webp';
 import blackInfotechPreview from '../assets/websites/blackinfotech.webp';
 import redBerriesPreview from '../assets/websites/redberries.webp';
 import butterflySistersPreview from '../assets/websites/butterflysisters.webp';
+import vblpTechPreview from '../assets/websites/vblptechsolutions.webp';
+import shreeAnnapurnaPreview from '../assets/websites/shreeannapurna.webp';
 
 const websites = [
   {
@@ -115,6 +117,7 @@ const websites = [
     url: 'https://vblptechsolutions.com/',
     industry: 'IT & Digital Services',
     location: 'Hyderabad, India',
+    image: vblpTechPreview,
     initials: 'VBLP',
     description: 'A technology services brand offering website development, app solutions, BPO support, IT services, and digital marketing for growing businesses.'
   },
@@ -123,6 +126,7 @@ const websites = [
     url: 'https://shreeannapurnabrahmanasevasamstha.com/',
     industry: 'Vedic Ritual Services',
     location: 'Hyderabad, India',
+    image: shreeAnnapurnaPreview,
     initials: 'SABS',
     description: 'A cultural and service platform helping families discover Hindu pooja, homam, and Brahmana seva support with clear online trust signals.'
   }
@@ -166,10 +170,12 @@ const capabilities = [
   },
   {
     icon: PanelsTopLeft,
-    title: 'Landing Page Conversion',
-    subtitle: 'WordPress • Creative • Testing',
-    desc: 'Campaign landing pages and digital creative designed for clarity, speed, and conversion, improved through structured A/B testing.',
-    tech: ['WordPress', 'Landing Pages', 'A/B Testing', 'Canva', 'HTML', 'E-commerce']
+    title: 'WordPress & Website Development',
+    subtitle: 'Business sites • Landing pages • E-commerce',
+    desc: 'Complete responsive WordPress websites built for Hyderabad businesses, freelancers, and growing brands—with clear structure, fast performance, SEO foundations, analytics, and conversion-focused journeys.',
+    tech: ['WordPress', 'Business Websites', 'Landing Pages', 'WooCommerce', 'Responsive Design', 'Technical SEO'],
+    href: '/wordpress-developer-hyderabad/',
+    cta: 'View WordPress Services'
   }
 ];
 
@@ -310,8 +316,8 @@ export default function Projects() {
                     <span key={tag} className="text-[9px] font-mono px-2 py-0.5 bg-white/5 text-white/60 border border-white/5 rounded">{tag}</span>
                   ))}
                 </div>
-                <a href="#footer" className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-widest text-white/70 hover:text-brand-red transition-colors">
-                  Discuss a Project <ArrowUpRight size={12} />
+                <a href={capability.href || '#start-project'} className="inline-flex min-h-11 items-center gap-1.5 text-xs font-mono uppercase tracking-widest text-white/70 hover:text-brand-red transition-colors">
+                  {capability.cta || 'Discuss a Project'} <ArrowUpRight size={12} />
                 </a>
               </div>
             </motion.div>

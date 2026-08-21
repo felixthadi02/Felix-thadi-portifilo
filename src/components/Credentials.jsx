@@ -11,7 +11,7 @@ import {
 import { FaLinkedinIn } from 'react-icons/fa';
 
 const highlights = [
-  { value: '3.5+', label: 'Years of experience', Icon: BriefcaseBusiness },
+  { value: '4', label: 'Years of experience', Icon: BriefcaseBusiness },
   { value: '744+', label: 'LinkedIn followers', Icon: UsersRound },
   { value: '90%', label: 'University grade', Icon: GraduationCap },
   { value: 'VBLP', label: 'Current company', Icon: BadgeCheck }
@@ -37,6 +37,7 @@ const topSkills = [
   'Mobile App Monetization',
   'Google Ads',
   'SEO',
+  'WordPress Development',
   'Social Media Management'
 ];
 

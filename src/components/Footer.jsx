@@ -17,13 +17,14 @@ export default function Footer() {
             <ul className="text-xs font-mono tracking-wider uppercase text-white/80 space-y-1.5">
               <li>SEO & Performance Marketing</li>
               <li>Google & Meta Advertising</li>
+              <li>WordPress & Website Development</li>
               <li>Mobile App Monetization</li>
               <li>Analytics & Content Strategy</li>
             </ul>
           </div>
           <div className="flex flex-col space-y-3">
             <h5 className="text-[11px] font-mono tracking-widest text-white/50 uppercase">Experience</h5>
-            <p className="text-sm font-sans text-white/90">3.5+ years across real estate, performance marketing, mobile app monetization, and e-commerce.</p>
+            <p className="text-sm font-sans text-white/90">4 years across real estate, performance marketing, mobile app monetization, and e-commerce.</p>
             <a href="#home" className="text-xs font-mono uppercase tracking-widest text-brand-red underline hover:text-white transition-colors pt-1">Back To Top</a>
           </div>
           <div className="flex flex-col space-y-3">
@@ -53,7 +54,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-8 border-t border-white/10 items-center text-left">
           <div className="text-xs font-mono text-white/40 tracking-wider">
             &copy; {currentYear} Felix Thadi. All rights reserved. <br />
-            <span className="text-[10px] text-white/30">Digital Marketing Lead & Growth Marketer</span>
+            <span className="text-[10px] text-white/30">Digital Marketing Expert & WordPress Freelancer in Hyderabad</span>
           </div>
           <div className="flex flex-wrap gap-4">
             <a href="mailto:felix.thadi@gmail.com" className="flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/5 hover:bg-brand-red/10 hover:border-brand-red/30 transition-all">

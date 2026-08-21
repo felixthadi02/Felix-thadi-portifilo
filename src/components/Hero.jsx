@@ -144,7 +144,7 @@ export default function Hero() {
               <span className="relative inline-flex h-2 w-2 rounded-full bg-brand-red" />
             </span>
             <p className="text-[9px] font-bold uppercase tracking-[0.14em] text-brand-red sm:text-[11px]">
-              Digital Marketing Lead • SEO &amp; Performance Marketing • 3.5+ Years
+              Digital Marketing Expert • Hyderabad • 4 Years
             </p>
           </motion.div>
 
@@ -156,7 +156,7 @@ export default function Hero() {
           >
             Hi, I'm a
             <span className="mt-2 block text-stroke hero-outline">
-              Digital<br />Marketing<br />Lead
+              Digital<br />Marketing<br />Expert in<br />Hyderabad
             </span>
           </motion.h1>
 
@@ -166,10 +166,10 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
           >
-            I help businesses turn SEO, paid ads, social media, branding, lead
-            generation, content, and analytics into measurable growth. As a digital
-            marketing expert in Hyderabad and freelance digital marketing consultant,
-            I lead growth at VBLP Tech Solutions while supporting brands across India.
+            I help businesses grow with complete web development and digital marketing—from
+            responsive WordPress websites and landing pages to SEO, Google Ads, Meta Ads,
+            social media, analytics, and lead generation. One connected strategy, built to
+            create visibility and qualified enquiries.
           </motion.p>
 
           <motion.div
@@ -178,8 +178,8 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3 }}
           >
-            <a href="#projects" className="hero-button hero-button-light group rounded-full bg-white px-4 py-3 text-[11px] font-bold tracking-wide text-black shadow-lg transition-transform duration-300 hover:scale-[1.03] active:scale-95 sm:px-5 sm:text-xs">
-              Explore Expertise
+            <a href="#start-project" className="hero-button hero-button-light group rounded-full bg-white px-4 py-3 text-[11px] font-bold tracking-wide text-black shadow-lg transition-transform duration-300 hover:scale-[1.03] active:scale-95 sm:px-5 sm:text-xs">
+              Discuss Your Growth
               <ArrowUpRight size={15} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </a>
             <a href="https://www.linkedin.com/in/thadifelix/" target="_blank" rel="noopener noreferrer" className="hero-button rounded-full border border-[#0a66c2]/70 bg-[#061a30]/70 px-4 py-3 text-[11px] font-bold tracking-wide text-white backdrop-blur-md transition-colors hover:bg-[#0a66c2] sm:text-xs">

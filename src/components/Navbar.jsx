@@ -6,8 +6,8 @@ const navLinks = [
   { name: 'Home', href: '#home' },
   { name: 'About', href: '#about' },
   { name: 'Experience', href: '#experience' },
-  { name: 'Expertise', href: '#projects' },
-  { name: 'Contact', href: '#footer' }
+  { name: 'Services', href: '#services' },
+  { name: 'Contact', href: '#start-project' }
 ];
 
 export default function Navbar() {
@@ -67,7 +67,7 @@ export default function Navbar() {
           {/* Right CTA / Mobile Toggle */}
           <div className="flex items-center space-x-4">
             <a
-              href="#footer"
+              href="#start-project"
               className="hidden md:inline-flex items-center justify-center px-6 py-2.5 rounded-full border border-white/20 bg-white/5 backdrop-blur-md text-white font-medium text-sm tracking-wide hover:bg-white hover:text-black hover:shadow-[0_0_20px_rgba(255,42,42,0.3)] transition-all duration-300"
             >
               Hire Me
@@ -110,7 +110,7 @@ export default function Navbar() {
                 </motion.a>
               ))}
               <motion.a
-                href="#footer"
+                href="#start-project"
                 onClick={() => setIsMobileOpen(false)}
                 className="mt-8 inline-flex items-center justify-center px-8 py-4 rounded-full border-2 border-white bg-white text-brand-red font-bold text-lg hover:bg-black hover:text-white hover:border-black transition-all duration-300"
                 initial={{ opacity: 0, y: 30 }}
