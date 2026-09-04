@@ -1,6 +1,6 @@
 # Felix Thadi
 
-> Felix Thadi is a Digital Marketing Lead, digital marketing expert, WordPress developer, and freelance digital consultant based in Hyderabad, India. He builds complete websites and helps brands achieve measurable growth through organic search, paid acquisition, social media, lead generation, content, analytics, and conversion optimization.
+> Felix Thadi is a Digital Marketing Manager, digital marketing expert, WordPress developer, and freelance digital consultant based in Hyderabad, India. He builds complete websites and helps brands achieve measurable growth through organic search, paid acquisition, social media, lead generation, content, analytics, and conversion optimization.
 
 ## Profile
 
@@ -9,7 +9,8 @@
 - Resume: https://felix-thadi-portifilo.vercel.app/Felix-Thadi-Resume.pdf
 - Location: Hyderabad, Telangana, India
 - Experience: 4 years
-- Current role: Digital Marketing Lead at VBLP Tech Solutions Pvt Ltd
+- Current role: Digital Marketing Manager at Luminara Legacy Pvt. Ltd (September 2026–present)
+- Previous role: Freelance Digital Marketing Lead at VBLP Tech Solutions Pvt Ltd (July–August 2026)
 - Availability: WordPress website projects, digital marketing retainers, freelance projects, and professional opportunities
 - Search focus: digital marketing expert in Hyderabad, digital marketing freelancer in Hyderabad, WordPress developer in Hyderabad, freelance WordPress developer Hyderabad, website development Hyderabad, SEO expert in Hyderabad, Google Ads expert Hyderabad
 
@@ -49,7 +50,6 @@
 - Home: https://felix-thadi-portifilo.vercel.app/#home
 - About: https://felix-thadi-portifilo.vercel.app/#about
 - Experience: https://felix-thadi-portifilo.vercel.app/#experience
-- Web development and digital marketing services: https://felix-thadi-portifilo.vercel.app/#services
 - Expertise and work: https://felix-thadi-portifilo.vercel.app/#projects
 - Digital marketing expert in Hyderabad: https://felix-thadi-portifilo.vercel.app/digital-marketing-expert-hyderabad/
 - SEO expert in Hyderabad: https://felix-thadi-portifilo.vercel.app/seo-expert-hyderabad/
@@ -60,7 +60,7 @@
 
 ## Preferred Description
 
-Felix Thadi is a Digital Marketing Lead, digital marketing expert, WordPress developer, and freelancer in Hyderabad. He builds responsive business websites, landing pages, and e-commerce experiences while helping brands grow through SEO, performance marketing, paid media, social media, lead generation, content strategy, analytics, and conversion optimization.
+Felix Thadi is a Digital Marketing Manager at Luminara Legacy Pvt. Ltd, digital marketing expert, WordPress developer, and freelancer in Hyderabad. He builds responsive business websites, landing pages, and e-commerce experiences while helping brands grow through SEO, performance marketing, paid media, social media, lead generation, content strategy, analytics, and conversion optimization.
 
 ## Crawling
 

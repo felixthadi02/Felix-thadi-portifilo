@@ -2,11 +2,19 @@ import { motion } from 'framer-motion';
 
 const experiences = [
   {
+    role: 'Digital Marketing Manager',
+    company: 'LUMINARA LEGACY PVT. LTD',
+    type: 'Full-time • On-site • Hyderabad',
+    period: 'Sep 2026 – Present',
+    desc: 'Managing digital marketing strategies focused on brand awareness, lead generation, social media growth, SEO, and performance marketing. Planning and optimising campaigns to improve visibility, engagement, and overall business growth.',
+    tech: ['Digital Marketing Management', 'Brand Awareness', 'Lead Generation', 'SEO', 'Performance Marketing', 'Social Media Growth', 'Campaign Strategy']
+  },
+  {
     role: 'Digital Marketing Lead',
     company: 'VBLP TECH SOLUTIONS PVT LTD',
-    type: 'Full-time • On-site • Hyderabad',
-    period: 'Jul 2026 – Present',
-    desc: 'Leading SEO, Google Ads, social media, and lead-generation strategies while handling the marketing team, coordinating with clients, and driving measurable business growth.',
+    type: 'Freelance • On-site • Hyderabad',
+    period: 'Jul 2026 – Aug 2026',
+    desc: 'Led SEO, Google Ads, social media, and lead-generation strategies while handling the marketing team, coordinating with clients, and driving measurable business growth.',
     tech: ['Digital Marketing Lead', 'Team Handling', 'SEO', 'Google Ads', 'Meta Ads', 'Lead Generation', 'Client Coordination']
   },
   {

@@ -73,13 +73,13 @@ export default function About() {
             </div>
             <div className="mt-2 text-center px-4 w-full">
               <h3 className="text-lg font-black tracking-tight text-white uppercase font-sans">Felix Thadi</h3>
-              <p className="text-xs font-mono font-bold tracking-widest text-[#FF2A2A] uppercase mt-1">Digital Marketing Lead</p>
+              <p className="text-xs font-mono font-bold tracking-widest text-[#FF2A2A] uppercase mt-1">Digital Marketing Manager</p>
               <div className="mt-2 flex justify-center items-center h-8 bg-white border border-black p-1.5 rounded space-x-0.5 overflow-hidden">
                 {[...Array(24)].map((_, index) => (
                   <div key={index} className="bg-black h-full" style={{ width: `${index % 3 === 0 ? 3 : index % 2 === 0 ? 1.5 : 0.8}px` }} />
                 ))}
               </div>
-              <span className="text-[9px] font-mono text-zinc-500 tracking-widest block mt-1 uppercase">SEO • PERFORMANCE • VBLP</span>
+              <span className="text-[9px] font-mono text-zinc-500 tracking-widest block mt-1 uppercase">SEO • PERFORMANCE • LUMINARA</span>
             </div>
           </motion.div>
         </div>
@@ -102,17 +102,17 @@ export default function About() {
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             <p>
-              I am <strong className="text-black font-black tracking-wide text-2xl uppercase">Felix Thadi</strong>, a Digital Marketing Lead with <strong className="text-black font-bold">4 years across SEO, performance marketing, lead generation, real estate, app monetization, and e-commerce</strong>.
+              I am <strong className="text-black font-black tracking-wide text-2xl uppercase">Felix Thadi</strong>, a Digital Marketing Manager with <strong className="text-black font-bold">4 years across SEO, performance marketing, lead generation, real estate, app monetization, and e-commerce</strong>.
             </p>
             <p>
-              I currently work as a Digital Marketing Lead at <strong>VBLP Tech Solutions Pvt Ltd</strong>, leading SEO, Google Ads, Meta Ads, social media, lead-generation strategy, team coordination, and client-focused growth execution.
+              I currently work as a Digital Marketing Manager at <strong>Luminara Legacy Pvt. Ltd</strong>, managing digital strategy across brand awareness, SEO, performance marketing, social media growth, lead generation, and campaign optimisation.
             </p>
             <p>
               If you are looking for a <strong className="text-black">digital marketing expert in Hyderabad</strong>, a <strong className="text-black">WordPress developer in Hyderabad</strong>, or one freelancer who can handle both, I combine website development with practical growth work: search visibility, paid campaigns, qualified leads, and clear performance reporting.
             </p>
             <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-white/90">
-              <li>Lead SEO, Google Ads, Meta Ads, social media, content, and reporting across channels.</li>
-              <li>Coordinate with clients and manage the marketing team to convert strategy into measurable results.</li>
+              <li>Manage integrated SEO, paid media, social media, brand awareness, lead generation, and reporting.</li>
+              <li>Plan and optimise campaigns to improve visibility, engagement, and measurable business growth.</li>
               <li>Optimize mobile revenue through <strong className="text-black">AdMob, AppLovin, and DT Exchange</strong>.</li>
               <li>Build real-estate lead-generation campaigns for UAE-focused audiences.</li>
               <li>Build complete responsive WordPress websites, landing pages, and e-commerce experiences.</li>
