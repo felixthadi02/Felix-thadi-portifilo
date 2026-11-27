@@ -61,7 +61,7 @@ const experiences = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="relative bg-[#0b0b0b] text-white pt-24 pb-32 px-6 md:px-12 select-none overflow-hidden">
+    <section id="experience" tabIndex={-1} className="relative bg-[#0b0b0b] text-white pt-24 pb-32 px-6 md:px-12 select-none overflow-hidden">
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-brand-red/5 rounded-full blur-[120px] pointer-events-none" />
       <div className="max-w-6xl mx-auto relative z-10">
         <div className="text-left mb-16">

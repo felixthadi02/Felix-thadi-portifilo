@@ -43,7 +43,7 @@ const topSkills = [
 
 export default function Credentials() {
   return (
-    <section id="credentials" className="relative overflow-hidden bg-[#f4f4f4] px-6 py-24 text-black md:px-12 md:py-32">
+    <section id="credentials" tabIndex={-1} className="relative overflow-hidden bg-[#f4f4f4] px-6 py-24 text-black md:px-12 md:py-32">
       <div className="pointer-events-none absolute -right-24 top-12 h-72 w-72 rounded-full bg-brand-red/15 blur-[90px]" />
       <div className="pointer-events-none absolute -left-32 bottom-0 h-80 w-80 rounded-full bg-black/5 blur-[100px]" />
 

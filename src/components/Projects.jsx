@@ -220,7 +220,7 @@ function WebsitePreview({ website }) {
 
 export default function Projects() {
   return (
-    <section id="projects" className="relative bg-[#0e0e0e] text-white pt-24 pb-32 px-6 md:px-12 select-none overflow-hidden border-t border-white/5">
+    <section id="projects" tabIndex={-1} className="relative bg-[#0e0e0e] text-white pt-24 pb-32 px-6 md:px-12 select-none overflow-hidden border-t border-white/5">
       <div className="absolute top-0 left-0 w-full h-full opacity-5 bg-[radial-gradient(#ff2a2a_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none" />
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="text-left mb-12">
@@ -284,7 +284,7 @@ export default function Projects() {
           ))}
         </div>
 
-        <div className="mt-28 text-left mb-16">
+        <div id="services" tabIndex={-1} className="mt-28 text-left mb-16">
           <div className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-white/10 bg-white/5 shadow-sm text-xs font-semibold uppercase tracking-wider mb-6 font-sans">
             <span className="w-1.5 h-1.5 bg-brand-red rounded-full" /> Expertise
           </div>

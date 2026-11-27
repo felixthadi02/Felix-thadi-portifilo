@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence, useScroll, useSpring } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 
@@ -13,6 +13,35 @@ const navLinks = [
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileOpen, setIsMobileOpen] = useState(false);
+  const toggleRef = useRef(null);
+  const drawerRef = useRef(null);
+  useEffect(() => {
+    if (!isMobileOpen) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKey = event => {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        setIsMobileOpen(false);
+        toggleRef.current?.focus();
+      }
+      if (event.key === 'Tab') {
+        const items = [toggleRef.current, ...drawerRef.current.querySelectorAll('a')];
+        const first = items[0], last = items.at(-1);
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+        if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+      }
+    };
+    const desktop = window.matchMedia('(min-width: 768px)');
+    const onResize = () => { if (desktop.matches) setIsMobileOpen(false); };
+    window.addEventListener('keydown', onKey);
+    desktop.addEventListener('change', onResize);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener('keydown', onKey);
+      desktop.removeEventListener('change', onResize);
+    };
+  }, [isMobileOpen]);
   const { scrollYProgress } = useScroll();
   const progressScale = useSpring(scrollYProgress, { stiffness: 120, damping: 24, mass: 0.25 });
 
@@ -77,7 +106,10 @@ export default function Navbar() {
             <button
               onClick={() => setIsMobileOpen(!isMobileOpen)}
               className="md:hidden text-white hover:text-brand-red transition-colors p-2"
+              ref={toggleRef}
               aria-label="Toggle menu"
+              aria-expanded={isMobileOpen}
+              aria-controls="mobile-navigation"
             >
               {isMobileOpen ? <X size={24} /> : <Menu size={24} />}
             </button>
@@ -89,6 +121,10 @@ export default function Navbar() {
       <AnimatePresence>
         {isMobileOpen && (
           <motion.div
+            ref={drawerRef}
+            id="mobile-navigation"
+            role="navigation"
+            aria-label="Mobile navigation"
             className="fixed inset-0 z-40 bg-brand-red flex flex-col justify-center px-8 md:hidden"
             initial={{ y: '-100%' }}
             animate={{ y: 0 }}

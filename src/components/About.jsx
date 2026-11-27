@@ -45,7 +45,7 @@ function BottomMarquee() {
 
 export default function About() {
   return (
-    <section id="about" className="relative bg-[#FF2A2A] text-white pt-24 pb-36 px-6 md:px-12 select-none overflow-hidden">
+    <section id="about" tabIndex={-1} className="relative bg-[#FF2A2A] text-white pt-24 pb-36 px-6 md:px-12 select-none overflow-hidden">
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
         <div className="lg:col-span-5 flex flex-col items-center justify-start relative pt-10">
           <div className="absolute -top-25 w-2 h-36 bg-black rounded-b-md z-10 shadow-lg" />

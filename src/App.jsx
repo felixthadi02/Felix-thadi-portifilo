@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { AnimatePresence, MotionConfig } from 'framer-motion';
 import Preloader from './components/Preloader';
 import Navbar from './components/Navbar';
@@ -15,6 +15,21 @@ import WhatsAppButton from './components/WhatsAppButton';
 function App() {
   const [loading, setLoading] = useState(true);
 
+  useEffect(() => {
+    if (loading) return;
+    const followHash = () => {
+      let id;
+      try { id = decodeURIComponent(window.location.hash.slice(1)); } catch { return; }
+      const target = document.getElementById(id);
+      if (!target) return;
+      target.scrollIntoView({ behavior: 'instant', block: 'start' });
+      target.focus({ preventScroll: true });
+    };
+    followHash();
+    window.addEventListener('hashchange', followHash);
+    return () => window.removeEventListener('hashchange', followHash);
+  }, [loading]);
+
   return (
     <MotionConfig reducedMotion="user">
       <AnimatePresence mode="wait">
@@ -23,8 +38,9 @@ function App() {
 
       {!loading && (
         <div className="relative w-full min-h-screen bg-[#0b0b0b] text-[#f4f4f4] overflow-x-hidden font-sans">
+          <a className="skip-link" href="#main-content">Skip to content</a>
           <Navbar />
-          <main>
+          <main id="main-content" tabIndex={-1}>
             <Hero />
             <About />
             <Experience />

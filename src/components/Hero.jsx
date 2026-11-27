@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { motion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 import {
   ArrowUpRight,
   ChevronDown,
@@ -15,6 +15,7 @@ import videoPoster from '../assets/felix-video-poster.webp';
 
 export default function Hero() {
   const videoRef = useRef(null);
+  const reducedMotion = useReducedMotion();
   const completedPlaysRef = useRef(0);
   const [isPlaying, setIsPlaying] = useState(false);
   const [isMuted, setIsMuted] = useState(true);
@@ -96,14 +97,14 @@ export default function Hero() {
   };
 
   return (
-    <section id="home" className="relative flex min-h-[100dvh] w-full items-center overflow-hidden bg-[#070707] pt-24 text-white sm:pt-28 lg:pt-20">
+    <section id="home" tabIndex={-1} className="relative flex min-h-[100dvh] w-full items-center overflow-hidden bg-[#070707] pt-24 text-white sm:pt-28 lg:pt-20">
       <div className="absolute inset-0 z-0 overflow-hidden bg-[#070707]">
         <div className="absolute inset-y-0 right-0 w-full overflow-hidden sm:w-[78%] lg:w-[74%]">
           <video
             ref={videoRef}
             src="/felix-intro.mp4"
             poster={videoPoster}
-            autoPlay
+            autoPlay={!reducedMotion}
             muted={isMuted}
             playsInline
             preload="metadata"
